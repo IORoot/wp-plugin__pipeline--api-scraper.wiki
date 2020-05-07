@@ -1,0 +1,8 @@
+## YouTube
+
+YouTube API Reference [https://developers.google.com/youtube/v3/docs](https://developers.google.com/youtube/v3/docs)
+
+## Instagram
+
+Instamancer Scraper [https://github.com/ScriptSmith/instamancer](https://github.com/ScriptSmith/instamancer)
+
