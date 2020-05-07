@@ -5,4 +5,5 @@ YouTube API Reference [https://developers.google.com/youtube/v3/docs](https://de
 ## Instagram
 
 Instamancer Scraper [https://github.com/ScriptSmith/instamancer](https://github.com/ScriptSmith/instamancer)
+Instagram Private API (python) [https://github.com/ping/instagram_private_api](https://github.com/ping/instagram_private_api)
 
